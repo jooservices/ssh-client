@@ -22,6 +22,10 @@ updates:
       time: '09:00'
       timezone: UTC
     open-pull-requests-limit: 5
+    groups:
+      codeql:
+        patterns:
+          - github/codeql-action/*
     labels:
       - dependencies
     commit-message:
